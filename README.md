@@ -102,3 +102,7 @@ Everything left of the crypto boundary stays on the device: raw frames, detectio
 ## Roadmap
 
 The production target is a native Android app: CameraX + ARCore Depth for dimensional checks, PaliGemma via MediaPipe for SKU visual match, and Android Keystore hardware attestation with Play Integrity. This web MVP implements the identical evidence pipeline with browser equivalents so the protocol, manifest schema and verifier are final and portable.
+
+---
+
+Repo maintained by [G Nandakishore Reddy](https://www.nandakishore.dev) · more projects at [nandakishore.dev](https://www.nandakishore.dev)
